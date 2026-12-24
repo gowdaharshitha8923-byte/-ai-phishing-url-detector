@@ -1,6 +1,6 @@
 # -ai-phishing-url-detector
 Machine Learning &amp; Streamlit web app to detect phishing URLs using Python.
-🛡️ AI Phishing URL Detector
+#🛡️ AI Phishing URL Detector
 
 A Machine Learning and Streamlit web application built with Python that analyzes website URLs for common security anomalies and predicts phishing risks in real time.
 
